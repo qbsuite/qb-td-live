@@ -44,22 +44,6 @@
           ]
         },
         {
-          "name": "Cottondale B",
-          "teams": [
-            {
-              "name": "Cottondale B",
-              "players": [
-                {
-                  "name": "Elijah Reynolds"
-                },
-                {
-                  "name": "Hunter Gough"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "name": "Valencia",
           "teams": [
             {
@@ -73,6 +57,44 @@
                 },
                 {
                   "name": "Samantha Norman"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tallahassee State",
+          "teams": [
+            {
+              "name": "Tallahassee State",
+              "players": [
+                {
+                  "name": "Annabeth Norris"
+                },
+                {
+                  "name": "Ian Faletti"
+                },
+                {
+                  "name": "Eli Carson"
+                },
+                {
+                  "name": "Skye Flournoy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cottondale B",
+          "teams": [
+            {
+              "name": "Cottondale B",
+              "players": [
+                {
+                  "name": "Elijah Reynolds"
+                },
+                {
+                  "name": "Hunter Gough"
                 }
               ]
             }
@@ -224,28 +246,6 @@
                 },
                 {
                   "name": "Khian Reid"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Tallahassee State",
-          "teams": [
-            {
-              "name": "Tallahassee State",
-              "players": [
-                {
-                  "name": "Annabeth Norris"
-                },
-                {
-                  "name": "Ian Faletti"
-                },
-                {
-                  "name": "Eli Carson"
-                },
-                {
-                  "name": "Skye Flournoy"
                 }
               ]
             }
