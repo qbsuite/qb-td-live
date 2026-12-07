@@ -1,1 +1,257 @@
-{"version":"2.1.1","objects":[{"type":"Tournament","name":"SHOW-ME Chipola","registrations":[{"name":"Chipola","teams":[{"name":"Chipola","players":[{"name":"Jeremy Scurlock"},{"name":"Rhett Bethea"},{"name":"Trent Watson"},{"name":"Landen Bernier"}]}]},{"name":"Cottondale A","teams":[{"name":"Cottondale A","players":[{"name":"John Ross Green"},{"name":"Landon Pumphrey"}]}]},{"name":"Cottondale B","teams":[{"name":"Cottondale B","players":[{"name":"Elijah Reynolds"},{"name":"Hunter Gough"}]}]},{"name":"Valencia","teams":[{"name":"Valencia","players":[{"name":"Clete Reinberger"}]}]},{"name":"CF-A","teams":[{"name":"CF-A","players":[{"name":"Ben Barnes"}]}]},{"name":"CF-B","teams":[{"name":"CF-B","players":[{"name":"Nicholas Pini"}]}]},{"name":"Santa Fe-Apples","teams":[{"name":"Santa Fe-Apples","players":[{"name":"Lakela D'Angelis"},{"name":"Lisa Ye"},{"name":"Amalia Griffin"},{"name":"George Cloutier"}]}]},{"name":"Santa Fe-Berries","teams":[{"name":"Santa Fe-Berries","players":[{"name":"Eric Porter"},{"name":"Enzo Carrascosa"},{"name":"Kier Teves"},{"name":"Matthew Hennig"}]}]},{"name":"Santa Fe-Chocolate","teams":[{"name":"Santa Fe-Chocolate","players":[{"name":"Ethan Hobbs"},{"name":"Henry Weber"},{"name":"Micah Walters"}]}]},{"name":"CF-C","teams":[{"name":"CF-C","players":[{"name":"Ariana"}]}]}]}]}
+{
+  "version": "2.1.1",
+  "objects": [
+    {
+      "type": "Tournament",
+      "name": "SHOW-ME Chipola",
+      "registrations": [
+        {
+          "name": "Chipola",
+          "teams": [
+            {
+              "name": "Chipola",
+              "players": [
+                {
+                  "name": "Jeremy Scurlock"
+                },
+                {
+                  "name": "Rhett Bethea"
+                },
+                {
+                  "name": "Trent Watson"
+                },
+                {
+                  "name": "Landen Bernier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cottondale A",
+          "teams": [
+            {
+              "name": "Cottondale A",
+              "players": [
+                {
+                  "name": "John Ross Green"
+                },
+                {
+                  "name": "Landon Pumphrey"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cottondale B",
+          "teams": [
+            {
+              "name": "Cottondale B",
+              "players": [
+                {
+                  "name": "Elijah Reynolds"
+                },
+                {
+                  "name": "Hunter Gough"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Valencia",
+          "teams": [
+            {
+              "name": "Valencia",
+              "players": [
+                {
+                  "name": "Clete Reinberger"
+                },
+                {
+                  "name": "Keira Mackinnon"
+                },
+                {
+                  "name": "Samantha Norman"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CF-A",
+          "teams": [
+            {
+              "name": "CF-A",
+              "players": [
+                {
+                  "name": "Ben Barnes"
+                },
+                {
+                  "name": "Max Kuykendall"
+                },
+                {
+                  "name": "Sarah Levy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CF-B",
+          "teams": [
+            {
+              "name": "CF-B",
+              "players": [
+                {
+                  "name": "Nicholas Pini"
+                },
+                {
+                  "name": "Adrianna Gonzalez"
+                },
+                {
+                  "name": "Ryan San"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Santa Fe-Apples",
+          "teams": [
+            {
+              "name": "Santa Fe-Apples",
+              "players": [
+                {
+                  "name": "Lakela D'Angelis"
+                },
+                {
+                  "name": "Lisa Ye"
+                },
+                {
+                  "name": "Amalia Griffin"
+                },
+                {
+                  "name": "George Cloutier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Santa Fe-Berries",
+          "teams": [
+            {
+              "name": "Santa Fe-Berries",
+              "players": [
+                {
+                  "name": "Eric Porter"
+                },
+                {
+                  "name": "Enzo Carrascosa"
+                },
+                {
+                  "name": "Kier Teves"
+                },
+                {
+                  "name": "Matthew Hennig"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Santa Fe-Chocolate",
+          "teams": [
+            {
+              "name": "Santa Fe-Chocolate",
+              "players": [
+                {
+                  "name": "Ethan Hobbs"
+                },
+                {
+                  "name": "Henry Weber"
+                },
+                {
+                  "name": "Micah Walters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Broward-A",
+          "teams": [
+            {
+              "name": "Broward-A",
+              "players": [
+                {
+                  "name": "Gabby Perez-Ortega"
+                },
+                {
+                  "name": "Johnny Ni"
+                },
+                {
+                  "name": "Karen Fung"
+                },
+                {
+                  "name": "Jose 'Mikhail' Luna"
+                },
+                {
+                  "name": "Kaylas Potievskiy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Broward-B",
+          "teams": [
+            {
+              "name": "Broward-B",
+              "players": [
+                {
+                  "name": "Amanda Lawrence"
+                },
+                {
+                  "name": "Beatrice Mendez"
+                },
+                {
+                  "name": "Camilo Acosta"
+                },
+                {
+                  "name": "Nidhima Datta"
+                },
+                {
+                  "name": "Khian Reid"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tallahassee State",
+          "teams": [
+            {
+              "name": "Tallahassee State",
+              "players": [
+                {
+                  "name": "Annabeth Norris"
+                },
+                {
+                  "name": "Ian Faletti"
+                },
+                {
+                  "name": "Eli Carson"
+                },
+                {
+                  "name": "Skye Flournoy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
