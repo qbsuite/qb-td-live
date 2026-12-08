@@ -1,0 +1,234 @@
+{
+  "version": "2.1.1",
+  "objects": [
+    {
+      "type": "Tournament",
+      "name": "qb-td sim 12-12 online (ignore)",
+      "registrations": [
+        {
+          "name": "Sim Alpha Academy A",
+          "teams": [
+            {
+              "name": "Sim Alpha Academy A",
+              "players": [
+                {
+                  "name": "Elena Park"
+                },
+                {
+                  "name": "Wei Papadopoulos"
+                },
+                {
+                  "name": "Noor Ñúñez"
+                },
+                {
+                  "name": "Ivy O'Brien Jr."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Bravo HS",
+          "teams": [
+            {
+              "name": "Sim Bravo HS",
+              "players": [
+                {
+                  "name": "Elena Papadopoulos"
+                },
+                {
+                  "name": "Wei Zhang"
+                },
+                {
+                  "name": "Noor Silva"
+                },
+                {
+                  "name": "Ivy Lee"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim St. John's \"A\"",
+          "teams": [
+            {
+              "name": "Sim St. John's \"A\"",
+              "players": [
+                {
+                  "name": "Zoë García"
+                },
+                {
+                  "name": "Jordan Kim"
+                },
+                {
+                  "name": "Liam Haddad"
+                },
+                {
+                  "name": "Ruth Nakamura"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Thomas Jefferson High School for Science and Technology (Alexandria, VA) A",
+          "teams": [
+            {
+              "name": "Sim Thomas Jefferson High School for Science and Technology (Alexandria, VA) A",
+              "players": [
+                {
+                  "name": "Sean Murphy"
+                },
+                {
+                  "name": "Mateo Rossi"
+                },
+                {
+                  "name": "Mia Farouk"
+                },
+                {
+                  "name": "Theo Chen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Lycée Échirolles",
+          "teams": [
+            {
+              "name": "Sim Lycée Échirolles",
+              "players": [
+                {
+                  "name": "Priya Duarte"
+                },
+                {
+                  "name": "Ava Cohen"
+                },
+                {
+                  "name": "Omar Novak"
+                },
+                {
+                  "name": "June Okafor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Foxtrot B",
+          "teams": [
+            {
+              "name": "Sim Foxtrot B",
+              "players": [
+                {
+                  "name": "Wei Park"
+                },
+                {
+                  "name": "Noor Papadopoulos"
+                },
+                {
+                  "name": "Ivy Ñúñez"
+                },
+                {
+                  "name": "Elena O'Brien Jr."
+                },
+                {
+                  "name": "Quinn Sub-Player"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Golf & Hotel",
+          "teams": [
+            {
+              "name": "Sim Golf & Hotel",
+              "players": [
+                {
+                  "name": "Ana Patel"
+                },
+                {
+                  "name": "Kai Zhang"
+                },
+                {
+                  "name": "Leo Silva"
+                },
+                {
+                  "name": "Sam Lee"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim India <Juliet>",
+          "teams": [
+            {
+              "name": "Sim India <Juliet>",
+              "players": [
+                {
+                  "name": "Jordan García"
+                },
+                {
+                  "name": "Liam Kim"
+                },
+                {
+                  "name": "Ruth Haddad"
+                },
+                {
+                  "name": "Zoë Nakamura"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Kilo",
+          "teams": [
+            {
+              "name": "Sim Kilo",
+              "players": [
+                {
+                  "name": "Mateo Murphy"
+                },
+                {
+                  "name": "Mia Rossi"
+                },
+                {
+                  "name": "Theo Farouk"
+                },
+                {
+                  "name": "Sean Chen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sim Lima",
+          "teams": [
+            {
+              "name": "Sim Lima",
+              "players": [
+                {
+                  "name": "Ava Duarte"
+                },
+                {
+                  "name": "Omar Cohen"
+                },
+                {
+                  "name": "June Novak"
+                },
+                {
+                  "name": "Priya Okafor"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
