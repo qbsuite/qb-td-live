@@ -101,29 +101,41 @@
           ]
         },
         {
-          "name": "CF-A",
+          "name": "CF-Magni",
           "teams": [
             {
-              "name": "CF-A",
+              "name": "CF-Magni",
+              "_formerNames": [
+                "CF-A"
+              ],
               "players": [
                 {
-                  "name": "Ben Barnes"
+                  "name": "Ben Barner",
+                  "_formerNames": [
+                    "Ben Barnes"
+                  ]
                 },
                 {
                   "name": "Max Kuykendall"
                 },
                 {
-                  "name": "Sarah Levy"
+                  "name": "Destiny Granger",
+                  "_formerNames": [
+                    "Sarah Levy"
+                  ]
                 }
               ]
             }
           ]
         },
         {
-          "name": "CF-B",
+          "name": "CF-Modi",
           "teams": [
             {
-              "name": "CF-B",
+              "name": "CF-Modi",
+              "_formerNames": [
+                "CF-B"
+              ],
               "players": [
                 {
                   "name": "Nicholas Pini"
@@ -132,7 +144,10 @@
                   "name": "Adrianna Gonzalez"
                 },
                 {
-                  "name": "Ryan San"
+                  "name": "Chanel Xie",
+                  "_formerNames": [
+                    "Ryan San"
+                  ]
                 }
               ]
             }
@@ -151,20 +166,29 @@
                   "name": "Lisa Ye"
                 },
                 {
-                  "name": "Amalia Griffin"
+                  "name": "Henry Weber",
+                  "_formerNames": [
+                    "Amalia Griffin"
+                  ]
                 },
                 {
-                  "name": "George Cloutier"
+                  "name": "Matthew Hennig",
+                  "_formerNames": [
+                    "George Cloutier"
+                  ]
                 }
               ]
             }
           ]
         },
         {
-          "name": "Santa Fe-Berries",
+          "name": "Santa Fe-Bananas",
           "teams": [
             {
-              "name": "Santa Fe-Berries",
+              "name": "Santa Fe-Bananas",
+              "_formerNames": [
+                "Santa Fe-Berries"
+              ],
               "players": [
                 {
                   "name": "Eric Porter"
@@ -176,26 +200,10 @@
                   "name": "Kier Teves"
                 },
                 {
-                  "name": "Matthew Hennig"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Santa Fe-Chocolate",
-          "teams": [
-            {
-              "name": "Santa Fe-Chocolate",
-              "players": [
-                {
-                  "name": "Ethan Hobbs"
-                },
-                {
-                  "name": "Henry Weber"
-                },
-                {
-                  "name": "Micah Walters"
+                  "name": "Amalia Griffin",
+                  "_formerNames": [
+                    "Matthew Hennig"
+                  ]
                 }
               ]
             }
