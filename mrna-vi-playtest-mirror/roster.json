@@ -1,0 +1,140 @@
+{
+  "version": "2.1.1",
+  "objects": [
+    {
+      "type": "Tournament",
+      "name": "MRNA VI Playtest Mirror",
+      "registrations": [
+        {
+          "name": "1",
+          "teams": [
+            {
+              "name": "1",
+              "players": [
+                {
+                  "name": "Nathaniel Hull"
+                },
+                {
+                  "name": "Daniel Hothem"
+                },
+                {
+                  "name": "Megan Wang"
+                },
+                {
+                  "name": "Taylor Harvey"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2",
+          "teams": [
+            {
+              "name": "2",
+              "players": [
+                {
+                  "name": "Benjamin Chapman"
+                },
+                {
+                  "name": "Mattias Ehatamm"
+                },
+                {
+                  "name": "Gareth Thorlakson"
+                },
+                {
+                  "name": "Munir Siddiqui"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "3",
+          "teams": [
+            {
+              "name": "3",
+              "players": [
+                {
+                  "name": "Charles Hang"
+                },
+                {
+                  "name": "Jeremy Cummings"
+                },
+                {
+                  "name": "Annabelle Yang / Delyn Stephenson"
+                },
+                {
+                  "name": "Neal Joshi (tentative)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "4",
+          "teams": [
+            {
+              "name": "4",
+              "players": [
+                {
+                  "name": "Dan Ni"
+                },
+                {
+                  "name": "David Do"
+                },
+                {
+                  "name": "Mike Bent Li"
+                },
+                {
+                  "name": "Trisco Le"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "5",
+          "teams": [
+            {
+              "name": "5",
+              "players": [
+                {
+                  "name": "Mitch McCullar"
+                },
+                {
+                  "name": "Wang"
+                },
+                {
+                  "name": "Olin Bose"
+                },
+                {
+                  "name": "William Horton"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "6",
+          "teams": [
+            {
+              "name": "6",
+              "players": [
+                {
+                  "name": "Michael Zhou"
+                },
+                {
+                  "name": "Alex Thomas"
+                },
+                {
+                  "name": "Kevin Zheng"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
