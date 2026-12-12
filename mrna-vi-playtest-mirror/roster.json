@@ -105,10 +105,16 @@
                   "name": "David Do"
                 },
                 {
-                  "name": "Mike Bent Li"
+                  "name": "Mike Bentley",
+                  "_formerNames": [
+                    "Mike Bent Li"
+                  ]
                 },
                 {
-                  "name": "Trisco Le"
+                  "name": "Tris Cole",
+                  "_formerNames": [
+                    "Trisco Le"
+                  ]
                 }
               ]
             }
@@ -127,7 +133,10 @@
                   "name": "Mitch McCullar"
                 },
                 {
-                  "name": "Wang"
+                  "name": "Andrew Wang",
+                  "_formerNames": [
+                    "Wang"
+                  ]
                 },
                 {
                   "name": "Olin Bose"
