@@ -238,9 +238,6 @@
                 },
                 {
                   "name": "Jose 'Mikhail' Luna"
-                },
-                {
-                  "name": "Kaylas Potievskiy"
                 }
               ]
             }
@@ -253,7 +250,10 @@
               "name": "Broward-B",
               "players": [
                 {
-                  "name": "Amanda Lawrence"
+                  "name": "Jame Lawrence",
+                  "_formerNames": [
+                    "Amanda Lawrence"
+                  ]
                 },
                 {
                   "name": "Beatrice Mendez"
@@ -262,10 +262,10 @@
                   "name": "Camilo Acosta"
                 },
                 {
-                  "name": "Nidhima Datta"
-                },
-                {
-                  "name": "Khian Reid"
+                  "name": "Kaylas Potievskiy",
+                  "_formerNames": [
+                    "Nidhima Datta"
+                  ]
                 }
               ]
             }
