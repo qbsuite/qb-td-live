@@ -6,10 +6,13 @@
       "name": "MRNA VI Playtest Mirror",
       "registrations": [
         {
-          "name": "1",
+          "name": "Hull et al.",
           "teams": [
             {
-              "name": "1",
+              "name": "Hull et al.",
+              "_formerNames": [
+                "1"
+              ],
               "players": [
                 {
                   "name": "Nathaniel Hull"
@@ -28,10 +31,13 @@
           ]
         },
         {
-          "name": "2",
+          "name": "Chapman et al.",
           "teams": [
             {
-              "name": "2",
+              "name": "Chapman et al.",
+              "_formerNames": [
+                "2"
+              ],
               "players": [
                 {
                   "name": "Benjamin Chapman"
@@ -50,10 +56,13 @@
           ]
         },
         {
-          "name": "3",
+          "name": "Remedios \\varrho",
           "teams": [
             {
-              "name": "3",
+              "name": "Remedios \\varrho",
+              "_formerNames": [
+                "3"
+              ],
               "players": [
                 {
                   "name": "Charles Hang"
@@ -62,20 +71,32 @@
                   "name": "Jeremy Cummings"
                 },
                 {
-                  "name": "Annabelle Yang / Delyn Stephenson"
+                  "name": "Annabelle Yang",
+                  "_formerNames": [
+                    "Annabelle Yang / Delyn Stephenson"
+                  ]
                 },
                 {
-                  "name": "Neal Joshi (tentative)"
+                  "name": "Delyn Stephenson",
+                  "_formerNames": [
+                    "Neal Joshi (tentative)"
+                  ]
+                },
+                {
+                  "name": "Neal Joshi"
                 }
               ]
             }
           ]
         },
         {
-          "name": "4",
+          "name": "2x4",
           "teams": [
             {
-              "name": "4",
+              "name": "2x4",
+              "_formerNames": [
+                "4"
+              ],
               "players": [
                 {
                   "name": "Dan Ni"
@@ -94,10 +115,13 @@
           ]
         },
         {
-          "name": "5",
+          "name": "McCullar et al.",
           "teams": [
             {
-              "name": "5",
+              "name": "McCullar et al.",
+              "_formerNames": [
+                "5"
+              ],
               "players": [
                 {
                   "name": "Mitch McCullar"
@@ -116,10 +140,13 @@
           ]
         },
         {
-          "name": "6",
+          "name": "Oh my god Becky, look at her buzz",
           "teams": [
             {
-              "name": "6",
+              "name": "Oh my god Becky, look at her buzz",
+              "_formerNames": [
+                "6"
+              ],
               "players": [
                 {
                   "name": "Michael Zhou"
