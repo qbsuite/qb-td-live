@@ -1,0 +1,152 @@
+{
+  "version": "2.1.1",
+  "objects": [
+    {
+      "type": "Tournament",
+      "name": "d-test",
+      "registrations": [
+        {
+          "name": "a1",
+          "teams": [
+            {
+              "name": "a1",
+              "players": [
+                {
+                  "name": "2"
+                },
+                {
+                  "name": "231"
+                },
+                {
+                  "name": "31"
+                },
+                {
+                  "name": "1232"
+                },
+                {
+                  "name": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "jojkl",
+          "teams": [
+            {
+              "name": "jojkl",
+              "players": [
+                {
+                  "name": "2jlj"
+                },
+                {
+                  "name": "lk2jlk13j1kl2j"
+                },
+                {
+                  "name": "lk3jlkl"
+                },
+                {
+                  "name": "jlk1jk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "123",
+          "teams": [
+            {
+              "name": "123",
+              "players": [
+                {
+                  "name": "kjlhkj"
+                },
+                {
+                  "name": "h3k12h32kjl1hj"
+                },
+                {
+                  "name": "32jh"
+                },
+                {
+                  "name": "1ljk23hl"
+                },
+                {
+                  "name": "1jk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "123h21lj3",
+          "teams": [
+            {
+              "name": "123h21lj3",
+              "players": [
+                {
+                  "name": "31kj2lh3"
+                },
+                {
+                  "name": "k1h3k1jh"
+                },
+                {
+                  "name": "l3kh1l23hjl132kj"
+                },
+                {
+                  "name": "1l23h1"
+                },
+                {
+                  "name": "hl3jh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "123j",
+          "teams": [
+            {
+              "name": "123j",
+              "players": [
+                {
+                  "name": "1jkl3;2;1k2j3"
+                },
+                {
+                  "name": ";l1k2j3"
+                },
+                {
+                  "name": ";1j23;1"
+                },
+                {
+                  "name": "kj3;1j3;kj12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "123123",
+          "teams": [
+            {
+              "name": "123123",
+              "players": [
+                {
+                  "name": "1123"
+                },
+                {
+                  "name": "21"
+                },
+                {
+                  "name": "3"
+                },
+                {
+                  "name": "321"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
