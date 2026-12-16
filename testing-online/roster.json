@@ -1,0 +1,89 @@
+{
+  "version": "2.1.1",
+  "objects": [
+    {
+      "type": "Tournament",
+      "name": "testing-online",
+      "registrations": [
+        {
+          "name": "CF-A",
+          "teams": [
+            {
+              "name": "CF-A",
+              "players": [
+                {
+                  "name": "Maximums"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CF-B",
+          "teams": [
+            {
+              "name": "CF-B",
+              "players": [
+                {
+                  "name": "Ben"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CF-C",
+          "teams": [
+            {
+              "name": "CF-C",
+              "players": [
+                {
+                  "name": "Nicolas"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SF-A",
+          "teams": [
+            {
+              "name": "SF-A",
+              "players": [
+                {
+                  "name": "Eric"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SF-B",
+          "teams": [
+            {
+              "name": "SF-B",
+              "players": [
+                {
+                  "name": "Kier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SF-C",
+          "teams": [
+            {
+              "name": "SF-C",
+              "players": [
+                {
+                  "name": "Lakela"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
